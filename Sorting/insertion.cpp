@@ -1,7 +1,7 @@
 #include <iostream>
 #include <vector>
 using namespace std;
-
+//O(n^2)
 void sort(vector<int> arr){
     int n=arr.size();
     for(int i=1;i<n;i++){
