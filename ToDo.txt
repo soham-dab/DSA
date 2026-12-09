@@ -1,0 +1,21 @@
+DSA:
+Array and strings
+Searching: linear, binary, search on one and two datatypes
+Sorting
+Bit Manipulation
+Hashing
+Two pointer
+Sliding Window
+Prefix sum
+Backtracking
+Linked list
+Stack
+Queue and deque
+binary tree and search
+Heap
+graph
+greedy
+Dynamic programming
+Trie
+String matching
+Range Query
