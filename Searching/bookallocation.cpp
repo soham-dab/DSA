@@ -2,6 +2,7 @@
 #include <vector>
 using namespace std;
 
+//aggresive cow same variety
 bool IsValid(vector<int> &pages,int n,int m,int MaxAllowedPages){
     int stu=1,page=0;
 
